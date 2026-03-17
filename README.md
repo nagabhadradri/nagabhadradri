@@ -16,7 +16,7 @@
 
 Results-driven **Data Analyst** with 3+ years of experience extracting insights from large-scale datasets to drive data-informed business decisions. I specialize in building and deploying machine learning models, predictive analysis, and translating complex data findings into clear business requirements.
 
-- 🔭 Currently working as a **Data Analyst at HEB, USA**
+- 🔭 Currently working as a **Data Analyst at Hilton Global, USA**
 - 🎓 **M.S. in Computer and Information Sciences** — University of North Texas
 - 💡 Passionate about **NLP**, **predictive modeling**, and **BI storytelling**
 - 📍 Based in the USA
